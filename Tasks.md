@@ -4,18 +4,17 @@
 - [API] (#api)
 - [Website] (#website)
 - [Analysis] (#analysis)
-- [Contributors] (#contributors)
 
 ## Data
 
 #### Schema
 * Change `db.charities.charityNumber` field type to string.
-* De-construct `mainCharity` field object. [dan-kwiat] (#dan-kwiat)
+* De-construct `mainCharity` field object. **_dan-kwiat_**
 * Rename `otherNames` -> `allNames`.
 * Merge `objects`.
 * Merge subsidiaries (`subNumber>0`) into main charities.
-* Redefine `db.charities.areaOfOperation` field to reference `db.extract_aoo_ref` ids. [dan-kwiat] (#dan-kwiat)
-* Redefine `db.charities.class` field to reference `db.extract_class_ref` ids. [dan-kwiat] (#dan-kwiat)
+* Redefine `db.charities.areaOfOperation` field to reference `db.extract_aoo_ref` ids. **_dan-kwiat_**
+* Redefine `db.charities.class` field to reference `db.extract_class_ref` ids. **_dan-kwiat_**
 * Define new objectives / activities fields for charities to update directly.
 * Timestamp each doc with last update (both from download & scraping)
 * Address unknown field definitions in `partB`.
@@ -27,8 +26,8 @@
 * Merge collections & endpoints.
 
 #### Geolocations
-* Geocode registered address. [dan-kwiat] (#dan-kwiat)
-* Geocode `extract_aoo_ref`. [dan-kwiat] (#dan-kwiat)
+* Geocode registered address. **_dan-kwiat_**
+* Geocode `extract_aoo_ref`. **_dan-kwiat_**
 * Extract & geocode location entities from charity `activities` / `areasOfBenefit`?
 
 #### Categories
@@ -40,9 +39,9 @@
 * Allow charities to submit PUT requests to update their objectives / activities.
 
 ## Website
-* Start new repo for charitybase.uk frontend. [dan-kwiat] (#dan-kwiat)
+* Start new repo for charitybase.uk frontend. **_dan-kwiat_**
 * Unique URL for each charity.
 * Map view
 
 ## Analysis
-* Plot trustee/employee/volunteer numbers. [dan-kwiat] (#dan-kwiat)
+* Plot trustee/employee/volunteer numbers. **_dan-kwiat_**
