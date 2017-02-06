@@ -1,9 +1,7 @@
-# Charity Base Tasks
-
-- [Data] (#data)
-- [API] (#api)
-- [Website] (#website)
-- [Analysis] (#analysis)
+* [Data] (#data)
+* [API] (#api)
+* [Website] (#website)
+* [Analysis] (#analysis)
 
 ## Data
 
