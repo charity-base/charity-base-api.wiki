@@ -32,6 +32,7 @@
 * Categorise charities by size e.g. local/national/global (based on income and/or areas of operation?)
 
 ## API
+* Introduce unit testing with Mocha + Chai
 * Assign API keys for extended use
 * Filter results by geolocation (proximity / bounding box)
 * Allow charities to submit PUT requests to update their objectives / activities.
