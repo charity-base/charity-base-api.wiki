@@ -15,7 +15,7 @@
 * Redefine `db.charities.class` field to reference `db.extract_class_ref` ids. **_dan-kwiat_**
 * Define new objectives / activities fields for charities to update directly.
 * Timestamp each doc with last update (both from download & scraping)
-* Address unknown field definitions in `partB`.
+* Address unknown field definitions in `partB` - [list here](https://gist.github.com/drkane/bae3fc8413e0075c7b7a496bb27ac3ee)
 * Define practice for combining inconsistent data from multiple sources.
 
 #### Countries
