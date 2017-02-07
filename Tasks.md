@@ -25,7 +25,7 @@
 
 #### Geolocations
 * Geocode registered address. **_dan-kwiat_**
-* Geocode `extract_aoo_ref`. **_dan-kwiat_**
+* Geocode `extract_aoo_ref` - [list here](https://gist.github.com/drkane/8973fd75009f502f28aacfdc396b40d2) **_dan-kwiat_**
 * Extract & geocode location entities from charity `activities` / `areasOfBenefit`?
 
 #### Categories
