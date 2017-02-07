@@ -45,3 +45,4 @@
 
 ## Analysis
 * Plot trustee/employee/volunteer numbers. **_dan-kwiat_**
+* Generate aggregate stats, eg for a local authority
