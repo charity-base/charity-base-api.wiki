@@ -21,7 +21,7 @@
 * Better titlecase function ([example here in python](https://github.com/drkane/random-charity-bot/blob/master/fetch_charity_data.py#L21) - [tests](https://github.com/drkane/random-charity-bot/blob/master/test_fetch.py))
 
 #### Countries
-* Add Scottish register (separate collection & endpoint). **_@kanedr_**
+* Add Scottish register (separate collection & endpoint). **_@drkane_**
 * Add NI register (separate collection & endpoint).
 * Merge collections & endpoints.
 * Add source, licence and acknowledgements to records
