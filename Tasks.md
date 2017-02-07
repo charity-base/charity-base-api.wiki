@@ -24,6 +24,7 @@
 * Add Scottish register (separate collection & endpoint).
 * Add NI register (separate collection & endpoint).
 * Merge collections & endpoints.
+* Add source, licence and acknowledgements to records
 
 #### Geolocations
 * Geocode registered address. **_dan-kwiat_**
