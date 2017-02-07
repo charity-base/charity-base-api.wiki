@@ -18,6 +18,7 @@
 * Address unknown field definitions in `partB` - [list here](https://gist.github.com/drkane/bae3fc8413e0075c7b7a496bb27ac3ee)
 * Define practice for combining inconsistent data from multiple sources.
 * Construct a definitive date registered and removed for each charity (NB this is more complicated than it looks)
+* Better titlecase function ([example here in python](https://github.com/drkane/random-charity-bot/blob/master/fetch_charity_data.py#L21) - [tests](https://github.com/drkane/random-charity-bot/blob/master/test_fetch.py))
 
 #### Countries
 * Add Scottish register (separate collection & endpoint).
