@@ -30,6 +30,7 @@
 
 #### Categories
 * Categorise charities by size e.g. local/national/global (based on income and/or areas of operation?)
+* Add tags that can be added by charities themselves
 
 ## API
 * Introduce unit testing with Mocha + Chai
