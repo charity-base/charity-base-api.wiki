@@ -6,7 +6,7 @@
 ## Data
 
 #### Schema
-* Change `db.charities.charityNumber` field type to string.
+* Change `db.charities.charityNumber` field type to string. _**@drkane** - pull request submitted_
 * De-construct `mainCharity` field object. **_dan-kwiat_**
 * Rename `otherNames` -> `allNames`.
 * Merge `objects`.
